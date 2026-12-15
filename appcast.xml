@@ -6,6 +6,14 @@
         <description>Appcast for Lens updates.</description>
         <language>en</language>
         <item>
+            <title>1.7.1</title>
+            <pubDate>Tue, 15 Dec 2026 13:10:08 +0900</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://whitehyun.github.io/lens-updates/Lens-1.7.1.dmg" length="74890949" type="application/octet-stream" sparkle:edSignature="IffUH3JwWD/WkHuZEsSc+YLezgtaDrVvfls0zhTYfQtgxCncbN70lpv/BgxvPgxwhP3DrDlWDCFkAYzUZaXjBg=="/>
+        </item>
+        <item>
             <title>1.7.0</title>
             <pubDate>Mon, 14 Dec 2026 12:31:02 +0900</pubDate>
             <sparkle:version>30</sparkle:version>
@@ -20,14 +28,6 @@
             <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure url="https://whitehyun.github.io/lens-updates/Lens-1.6.0.dmg" length="71341322" type="application/octet-stream" sparkle:edSignature="0XJY4fiYoZC7evrAQYbosk2N1umjrXMBDmq1B7pn6s39ZEdHv4YOe9gZof24ERC22ziMj3+OGhWSTNYehIYVDQ=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Sat, 28 Nov 2026 15:58:10 +0900</pubDate>
-            <sparkle:version>28</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://whitehyun.github.io/lens-updates/Lens-1.5.1.dmg" length="69921320" type="application/octet-stream" sparkle:edSignature="bJWdaf0gGxObO4umAnijVbpVZpHwNn7JugngHeqDKeFnFNtvD0JdD4OBq2YhTlxiu1M8qRUnPJEPVvNozuMdCA=="/>
         </item>
     </channel>
 </rss>
